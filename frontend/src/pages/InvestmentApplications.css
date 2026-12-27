@@ -1,0 +1,275 @@
+
+.ia-page {
+  width: 100%;
+  color: #1e293b;
+}
+
+.ia-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.ia-heading h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.ia-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.ia-primary-btn,
+.ia-refresh-btn,
+.ia-cancel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 7px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.ia-primary-btn {
+  color: white;
+  background: #2563eb;
+}
+
+.ia-primary-btn:hover {
+  background: #1d4ed8;
+}
+
+.ia-primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ia-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ia-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: min(430px, 100%);
+  padding: 10px 12px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #64748b;
+}
+
+.ia-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 13px;
+}
+
+.ia-refresh-btn {
+  color: #334155;
+  background: white;
+  border: 1px solid #e2e8f0;
+}
+
+.ia-table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.ia-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ia-table th,
+.ia-table td {
+  padding: 14px 15px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 12px;
+}
+
+.ia-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+}
+
+.ia-table td {
+  color: #334155;
+}
+
+.ia-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 11px;
+}
+
+.ia-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.ia-actions button,
+.ia-modal-header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 31px;
+  height: 31px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background: white;
+  color: #475569;
+  cursor: pointer;
+}
+
+.ia-actions button:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.ia-actions .ia-delete-btn:hover {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+.ia-empty,
+.ia-message {
+  padding: 35px;
+  text-align: center;
+  color: #64748b;
+}
+
+.ia-empty svg {
+  color: #94a3b8;
+}
+
+.ia-error {
+  padding: 11px 13px;
+  margin: 12px 0;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.ia-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.ia-modal {
+  width: min(540px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 22px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.ia-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.ia-modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #172554;
+}
+
+.ia-modal form {
+  display: flex;
+  flex-direction: column;
+}
+
+.ia-modal form label {
+  margin: 12px 0 6px;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ia-modal form input,
+.ia-modal form select,
+.ia-modal form textarea {
+  width: 100%;
+  padding: 10px 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+}
+
+.ia-modal form input:focus,
+.ia-modal form select:focus,
+.ia-modal form textarea:focus {
+  border-color: #2563eb;
+}
+
+.ia-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.ia-cancel-btn {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.ia-details p {
+  margin: 13px 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.ia-details a {
+  color: #2563eb;
+}
+
+@media (max-width: 650px) {
+  .ia-heading,
+  .ia-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ia-search {
+    width: 100%;
+  }
+}

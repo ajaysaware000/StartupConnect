@@ -1,0 +1,317 @@
+
+.mentor-activity-tracker {
+  padding: 24px;
+  color: #172b4d;
+}
+
+.mentor-tracker-header {
+  margin-bottom: 24px;
+}
+
+.mentor-tracker-header h1 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.mentor-tracker-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.mentor-tracker-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.mentor-tracker-card,
+.mentor-tracker-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.mentor-tracker-card h3 {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.mentor-tracker-card h2 {
+  font-size: 27px;
+  margin: 0;
+}
+
+.mentor-tracker-section {
+  margin-bottom: 20px;
+}
+
+.mentor-tracker-section h2 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.mentor-tracker-section p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .mentor-tracker-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .mentor-tracker-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .mentor-activity-tracker {
+    padding: 14px;
+  }
+}
+
+.mentor-tracker-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 18px;
+}
+
+.mentor-tracker-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+
+.mentor-tracker-table th,
+.mentor-tracker-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.mentor-tracker-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+}
+
+.mentor-tracker-table td {
+  color: #334155;
+}
+
+.mentor-tracker-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.mentor-tracker-error {
+  color: #dc2626;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.mentor-progress-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 110px;
+}
+
+.mentor-progress-bar {
+  width: 85px;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.mentor-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.mentor-progress-cell span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+.mentor-performance-summary {
+  display: flex;
+  gap: 16px;
+  margin: 18px 0;
+  flex-wrap: wrap;
+}
+
+.mentor-performance-summary > div {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  min-width: 180px;
+}
+
+.mentor-performance-summary h3 {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.mentor-performance-summary h2 {
+  color: #172b4d;
+  font-size: 23px;
+  margin: 0;
+}
+
+/* =========================================
+   TWO-WAY MENTOR FEEDBACK FORMS
+========================================= */
+
+.mentor-feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.mentor-feedback-form-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.mentor-feedback-form-card:hover {
+  box-shadow: 0 5px 16px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
+}
+
+.mentor-feedback-form-card h3 {
+  color: #172b4d;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.mentor-feedback-form-card p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.mentor-feedback-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mentor-feedback-form-card label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.mentor-feedback-form-card select,
+.mentor-feedback-form-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mentor-feedback-form-card select:focus,
+.mentor-feedback-form-card textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.mentor-feedback-form-card textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.mentor-feedback-form-card button {
+  margin-top: 12px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.mentor-feedback-form-card button:hover {
+  background: #1d4ed8;
+}
+
+.mentor-feedback-form-card button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Feedback average rating cards */
+
+.mentor-tracker-section .mentor-tracker-stats {
+  margin-top: 18px;
+}
+
+.mentor-tracker-card p {
+  margin-top: 8px;
+  margin-bottom: 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Feedback success/error message */
+
+.mentor-tracker-section .mentor-tracker-error {
+  margin: 15px 0;
+  padding: 12px 15px;
+  border-radius: 7px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  font-size: 13px;
+}
+
+/* Responsive design */
+
+@media (max-width: 850px) {
+  .mentor-feedback-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .mentor-feedback-form-card {
+    padding: 16px;
+  }
+
+  .mentor-feedback-form-card h3 {
+    font-size: 15px;
+  }
+
+  .mentor-feedback-form-card button {
+    width: 100%;
+  }
+}

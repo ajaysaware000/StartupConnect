@@ -1,0 +1,727 @@
+
+/* ==========================================
+   MENTOR MANAGEMENT PAGE
+========================================== */
+
+.mentor-management {
+  width: 100%;
+  min-height: 100%;
+  padding: 22px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.mentor-management * {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   PAGE HEADER
+========================================== */
+
+.mentor-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.mentor-page-heading h1 {
+  margin: 0 0 6px;
+  font-size: 23px;
+  font-weight: 700;
+  color: #172554;
+}
+
+.mentor-page-heading p {
+  margin: 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.mentor-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mentor-add-button,
+.mentor-refresh-button,
+.mentor-submit-button,
+.mentor-cancel-button,
+.mentor-review-button,
+.mentor-reject-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.mentor-add-button,
+.mentor-submit-button {
+  background: #2563eb;
+  color: #fff;
+  border: 1px solid #2563eb;
+}
+
+.mentor-add-button:hover,
+.mentor-submit-button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.mentor-refresh-button {
+  color: #334155;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+}
+
+.mentor-refresh-button:hover {
+  background: #f1f5f9;
+}
+
+/* ==========================================
+   ALERT MESSAGES
+========================================== */
+
+.mentor-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.mentor-alert button {
+  display: flex;
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.mentor-error {
+  color: #b91c1c;
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+}
+
+.mentor-success {
+  color: #15803d;
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+}
+
+/* ==========================================
+   STATISTICS CARDS
+========================================== */
+
+.mentor-statistics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.mentor-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
+}
+
+.mentor-stat-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2563eb;
+  background: #eff6ff;
+  border-radius: 9px;
+}
+
+.mentor-stat-card h3 {
+  margin: 0 0 5px;
+  color: #172554;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.mentor-stat-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+}
+
+/* ==========================================
+   MENTOR DIRECTORY
+========================================== */
+
+.mentor-directory {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.mentor-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 19px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.mentor-toolbar h2 {
+  margin: 0 0 5px;
+  color: #172554;
+  font-size: 16px;
+}
+
+.mentor-toolbar p {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.mentor-toolbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* SEARCH */
+
+.mentor-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 190px;
+  padding: 9px 11px;
+  color: #94a3b8;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+}
+
+.mentor-search-box input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #334155;
+  font-size: 11px;
+}
+
+.mentor-toolbar-controls select {
+  min-width: 130px;
+  padding: 10px;
+  color: #334155;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  font-size: 11px;
+}
+
+/* ==========================================
+   MENTOR TABLE
+========================================== */
+
+.mentor-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.mentor-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.mentor-table thead {
+  background: #f8fafc;
+}
+
+.mentor-table th {
+  padding: 14px 15px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.mentor-table td {
+  padding: 14px 15px;
+  color: #475569;
+  font-size: 11px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.mentor-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.mentor-name-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mentor-name-cell strong {
+  color: #1e293b;
+  font-size: 11px;
+}
+
+.mentor-name-cell span {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.mentor-empty {
+  padding: 35px !important;
+  color: #64748b !important;
+  text-align: center;
+}
+
+/* ==========================================
+   STATUS BADGES
+========================================== */
+
+.mentor-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.mentor-badge.verified {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.mentor-badge.pending {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.mentor-badge.rejected {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.mentor-badge.available {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.mentor-badge.busy {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.mentor-badge.unavailable {
+  color: #64748b;
+  background: #e2e8f0;
+}
+
+/* ==========================================
+   TABLE ACTION BUTTONS
+========================================== */
+
+.mentor-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.mentor-row-actions button {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.mentor-row-actions button:hover {
+  color: #2563eb;
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.mentor-row-actions button:last-child:hover {
+  color: #dc2626;
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+/* ==========================================
+   MODAL OVERLAY
+========================================== */
+
+.mentor-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(3px);
+  overflow-y: auto;
+}
+
+.mentor-modal {
+  width: 100%;
+  max-width: 720px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 22px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.2);
+}
+
+.mentor-form-modal {
+  max-width: 760px;
+}
+
+/* ==========================================
+   MODAL HEADER
+========================================== */
+
+.mentor-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.mentor-modal-header h2 {
+  margin: 0 0 5px;
+  color: #172554;
+  font-size: 17px;
+}
+
+.mentor-modal-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.mentor-modal-header > button {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.mentor-modal-header > button:hover {
+  background: #e2e8f0;
+}
+
+/* ==========================================
+   MENTOR FORM
+========================================== */
+
+.mentor-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.mentor-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #334155;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.mentor-form-grid input,
+.mentor-form-grid textarea {
+  width: 100%;
+  padding: 10px 11px;
+  color: #1e293b;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  transition: 0.2s ease;
+}
+
+.mentor-form-grid input:focus,
+.mentor-form-grid textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.mentor-form-grid textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.mentor-full-width {
+  grid-column: 1 / -1;
+}
+
+/* ==========================================
+   MODAL BUTTONS
+========================================== */
+
+.mentor-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 17px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.mentor-cancel-button,
+.mentor-review-button {
+  color: #475569;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+}
+
+.mentor-cancel-button:hover,
+.mentor-review-button:hover:not(:disabled) {
+  background: #f1f5f9;
+}
+
+.mentor-reject-button {
+  color: #dc2626;
+  background: #fff;
+  border: 1px solid #fecaca;
+}
+
+.mentor-reject-button:hover:not(:disabled) {
+  background: #fef2f2;
+}
+
+.mentor-modal-actions button:disabled,
+.mentor-heading-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   MENTOR PROFILE
+========================================== */
+
+.mentor-profile-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mentor-profile-content h3 {
+  margin: 0 0 5px;
+  color: #1d4ed8;
+  font-size: 20px;
+}
+
+.mentor-profile-content p {
+  margin: 0;
+  color: #475569;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.mentor-profile-content strong {
+  color: #1e293b;
+}
+
+.mentor-profile-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.mentor-linkedin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mentor-linkedin-link:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================
+   AVAILABILITY ACTIONS
+========================================== */
+
+.mentor-availability-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 17px;
+  padding-top: 17px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.mentor-availability-actions label {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mentor-availability-actions select {
+  min-width: 150px;
+  padding: 9px 11px;
+  color: #334155;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  font-size: 11px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1100px) {
+  .mentor-statistics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .mentor-management {
+    padding: 15px;
+  }
+
+  .mentor-page-heading {
+    align-items: flex-start;
+  }
+
+  .mentor-heading-actions {
+    width: 100%;
+  }
+
+  .mentor-heading-actions button {
+    flex: 1;
+  }
+
+  .mentor-toolbar {
+    align-items: flex-start;
+  }
+
+  .mentor-toolbar-controls {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .mentor-search-box {
+    flex: 1;
+    min-width: 150px;
+  }
+
+  .mentor-toolbar-controls select {
+    flex: 1;
+  }
+
+  .mentor-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mentor-full-width {
+    grid-column: auto;
+  }
+
+  .mentor-modal {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mentor-statistics {
+    grid-template-columns: 1fr;
+  }
+
+  .mentor-page-heading h1 {
+    font-size: 20px;
+  }
+
+  .mentor-heading-actions {
+    flex-direction: column;
+  }
+
+  .mentor-heading-actions button {
+    width: 100%;
+  }
+
+  .mentor-modal-overlay {
+    padding: 10px;
+  }
+
+  .mentor-modal-actions button {
+    flex: 1;
+  }
+
+  .mentor-availability-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mentor-availability-actions select {
+    width: 100%;
+  }
+}

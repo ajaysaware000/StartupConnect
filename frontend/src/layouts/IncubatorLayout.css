@@ -1,0 +1,40 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.incubator-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.incubator-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: calc(100% - 265px);
+  min-width: 0;
+  min-height: 100vh;
+  margin-left: 265px;
+}
+
+.incubator-content {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 25px 28px;
+  overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+  .incubator-main {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .incubator-content {
+    padding: 20px 15px;
+  }
+}
