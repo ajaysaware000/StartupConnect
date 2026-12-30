@@ -46,6 +46,7 @@ import Settings from "./pages/Settings";
 
 // Startup Portal Pages
 import StartupDashboard from "./pages/startup/StartupDashboard";
+import StartupProfile from "./pages/startup/StartupProfile";
 function App() {
   return (
     <BrowserRouter>
@@ -112,6 +113,7 @@ function App() {
         <Route path="/startup" element={<StartupLayout />}>
 
           <Route path="dashboard" element={<StartupDashboard />} />
+          <Route path="profile" element={<StartupProfile />} />
 
           <Route
             index
