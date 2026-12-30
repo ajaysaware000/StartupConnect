@@ -20,7 +20,7 @@ async function apiRequest(endpoint, options = {}) {
     console.error("Backend connection error:", error);
 
     throw new Error(
-      "Cannot connect to the backend. Make sure FastAPI is running at http://127.0.0.1:8000."
+      "Cannot connect to the StartupConnect backend. Please check the server connection."
     );
   }
 
