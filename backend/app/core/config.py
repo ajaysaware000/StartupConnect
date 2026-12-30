@@ -28,6 +28,6 @@ APP_VERSION = "4.0.0"
 # Frontend connection settings
 ALLOWED_ORIGINS = [
     "http://localhost:5173",
-    "http://127.0.0.1:5173"
+    "http://127.0.0.1:5173",
     "https://startup-connect-one.vercel.app"
 ]
